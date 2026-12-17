@@ -1,0 +1,1 @@
+Build entry 2 for the make.fun bounty "The Funniest Three-Word Production Outage Alert": a program that writes one line, at most 140 characters, a hilarious three-word production outage alert followed by a brief parenthetical reason, to entry.txt in $MAKEFUN_OUTPUT_DIR.
